@@ -1,0 +1,9 @@
+.hipaaform-preview { position: relative; border: 1px solid #dcdcde; border-radius: 8px; overflow: hidden; background: #fff; }
+.hipaaform-preview iframe { display: block; width: 100%; height: 320px; border: 0; pointer-events: none; transition: height .15s; }
+.hipaaform-preview__shield { position: absolute; inset: 0; cursor: default; }
+.hipaaform-preview__tag { position: absolute; top: 8px; right: 8px; padding: 2px 8px; border-radius: 999px; background: rgba(30, 30, 30, .75); color: #fff; font-size: 11px; line-height: 18px; }
+.hipaaform-block .components-notice { margin: 0 0 12px; }
+.hipaaform-picker { display: grid; gap: 8px; width: 100%; max-width: 520px; }
+.hipaaform-picker .components-base-control { margin-bottom: 0; }
+.hipaaform-picker__row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.block-editor-block-inspector .hipaaform-picker { margin-bottom: 16px; }
